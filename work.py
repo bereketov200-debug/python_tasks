@@ -1,5 +1,2 @@
-def main():
-    print("Fantasy Quest загружается...")
-    print("Игра запущена!")
-
-main()
+def to_celsius(f):
+    return 5 / 9 * (f - 32)
